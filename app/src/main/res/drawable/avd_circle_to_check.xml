@@ -1,0 +1,9 @@
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:drawable="@drawable/ic_circle_outline">
+    <target
+        android:name="circle"
+        android:animation="@anim/anim_circle_to_green" />
+    <target
+        android:name="check"
+        android:animation="@anim/anim_check_draw" />
+</animated-vector>

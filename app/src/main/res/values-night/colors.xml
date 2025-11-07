@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- НАША ПАЛИТРА ДЛЯ ТЕМНОЙ ТЕМЫ -->
+
+    <!-- Акцентный цвет (Коралловый): приглушенный для темного фона -->
+    <color name="coral_orange">#FF8A65</color>
+
+    <!-- Цвет подтверждения (Зеленый): более мягкий оттенок -->
+    <color name="green_confirm">#81C784</color>
+</resources>

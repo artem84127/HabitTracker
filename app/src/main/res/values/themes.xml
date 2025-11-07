@@ -1,0 +1,16 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Базовая тема приложения -->
+    <style name="Base.Theme.HabitTracker" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <!-- Определяем основные цвета для темы -->
+
+        <!-- colorPrimary: Основной брендовый цвет. Используется для кнопок, активных элементов. -->
+        <item name="colorPrimary">@color/coral_orange</item>
+
+        <!-- colorOnPrimary: Цвет текста и иконок, которые находятся ПОВЕРХ colorPrimary. -->
+        <item name="colorOnPrimary">@color/white</item>
+
+    </style>
+
+    <style name="Theme.HabitTracker" parent="Base.Theme.HabitTracker" />
+</resources>
